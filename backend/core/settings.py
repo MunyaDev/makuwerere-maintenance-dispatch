@@ -50,13 +50,13 @@ REST_FRAMEWORK = {
     'DEFAULT_PERMISSION_CLASSES': ['rest_framework.permissions.IsAuthenticated',],
 }
 
-CORS_ALLOWED_ORIGINS = ['http://localhost:3000','http://127.0.0.1:3000',]
+CORS_ALLOWED_ORIGINS = ['http://localhost:3000','http://127.0.0.1:3000','https://makuwerere-maintenance-dispatch.vercel.app',]
 CORS_ALLOW_CREDENTIALS = True
 SESSION_COOKIE_SAMESITE = 'Lax'
 SESSION_COOKIE_HTTPONLY = True
 CSRF_COOKIE_SAMESITE = 'Lax'
 CSRF_COOKIE_HTTPONLY = False
-CSRF_TRUSTED_ORIGINS = ['http://localhost:3000','http://127.0.0.1:3000',]
+CSRF_TRUSTED_ORIGINS = ['http://localhost:3000','http://127.0.0.1:3000','https://makuwerere-maintenance-dispatch.vercel.app',]
 
 if not DEBUG:
     SESSION_COOKIE_SECURE = True
